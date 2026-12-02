@@ -1,1 +1,4 @@
-SSFS updated: 2026-12-01 22:56:58.720031
+SSFS - Sustainable Sheep Farming Systems
+Build date: 2026-12-02 21:46:40 AWST
+Application checksum: a6ae84cef84315f653ab63b02a78f71f
+Updates: Visual score scale and Natural Capital Inputs
