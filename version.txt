@@ -1,4 +1,9 @@
 SSFS - Sustainable Sheep Farming Systems
-Build date: 2026-12-02 21:50:59 AWST
-Application checksum: a6ae84cef84315f653ab63b02a78f71f
-Updates: Visual score scale and Natural Capital Inputs
+Build date: 2026-12-03 18:27:56 AWST
+Application checksum: 50360903b8e17701d6c6f746ea0e863d
+Updates:
+- Radar chart with fixed 0-100 scale
+- Numerical domain scores
+- Five-band colour-coded score legend
+- Natural Capital Inputs page
+- 26 assessment metrics across seven domains
